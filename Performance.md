@@ -19,14 +19,11 @@ The tests have been performed on my current system at work:
 
 ### 1 GigaByte
 
-{{{#c
-
 Tool | Version | Command | Elapsed time | Verbose |
 ------------ | ------------- | ------------ | ------------ | ------------
 *rsync* | 3.0.6 | `rsync -avv file1 file2` | 00:11 min | Yes
 *rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 file2` | 00:10 min | Yes
 *ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o file2` | 00:03 min | Yes
-
 
 ### 10 GigaByte
 
@@ -36,14 +33,13 @@ Tool | Version | Command | Elapsed time | Verbose |
 *rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 file2` | 03:52 min | Yes
 *ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o file2` | 02:42 min | Yes
 
-
 ## Remote system
 
 Due to the fact, that *ByteWeiser* only supports local paths for the input and output files, the remote directory must be mounted locally (for example by using *CIFS* or *sshfs*).
 
 For this test, the target file is located on a *CIFS* mount in `/mnt/foo`.
 
-#### 1 GigaByte
+### 1 GigaByte
 
 Tool | Version | Command | Elapsed time | Verbose |
 ------------ | ------------- | ------------ | ------------ | ------------
@@ -51,7 +47,7 @@ Tool | Version | Command | Elapsed time | Verbose |
 *rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 /mnt/foo/file2` | 00:21 min | Yes
 *ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o /mnt/foo/file2` | 00:09 min | Yes
 
-#### 10 GigaByte
+### 10 GigaByte
 
 Tool | Version | Command | Elapsed time | Verbose |
 ------------ | ------------- | ------------ | ------------ | ------------

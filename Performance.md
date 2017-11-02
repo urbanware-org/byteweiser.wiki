@@ -4,9 +4,9 @@ For that, I created a file (`file1`) and duplicated it. Then, I edited the dupli
 
 Notice that the elapsed times are average values, no liability assumed.
 
-### Local system
+## Local system
 
-#### Environment
+### Environment
 
 The tests have been performed on my current system at work:
 
@@ -17,21 +17,23 @@ The tests have been performed on my current system at work:
   * **Sectors:** 4K
   * **File system:** *ext4*
 
-#### 1 GigaByte
+### 1 GigaByte
 
-Tool | Version | Command | Elapsed time |
------------- | ------------- | ------------ | ------------
-*rsync* | 3.0.6 | `rsync -avv file1 file2` | 00:11 min
-*rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 file2` | 00:10 min
-*ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o file2` | 00:03 min
+Tool | Version | Command | Elapsed time | Comment |
+------------ | ------------- | ------------ | ------------ | ------------
+*rsync* | 3.0.6 | `rsync -avv file1 file2` | 00:11 min | Verbose
+*rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 file2` | 00:10 min | Verbose
+*ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o file2` | 00:03 min | Verbose
 
-#### 10 GigaByte
 
-Tool | Version | Command | Elapsed time |
------------- | ------------- | ------------ | ------------
-*rsync* | 3.0.6 | `rsync -avv file1 file2` | 03:12 min
-*rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 file2` | 03:52 min
-*ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o file2` | 02:42 min
+### 10 GigaByte
+
+Tool | Version | Command | Elapsed time | Comment |
+------------ | ------------- | ------------ | ------------ | ------------
+*rsync* | 3.0.6 | `rsync -avv file1 file2` | 03:12 min | Verbose
+*rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 file2` | 03:52 min | Verbose
+*ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o file2` | 02:42 min | Verbose
+
 
 ### Remote system
 
@@ -41,16 +43,16 @@ For this test, the target file is located on a *CIFS* mount in `/mnt/foo`.
 
 #### 1 GigaByte
 
-Tool | Version | Command | Elapsed time |
------------- | ------------- | ------------ | ------------
-*rsync* | 3.0.6 | `rsync -avv file1 /mnt/foo/file2` | 00:09 min
-*rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 /mnt/foo/file2` | 00:21 min
-*ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o /mnt/foo/file2` | 00:09 min
+Tool | Version | Command | Elapsed time | Comment |
+------------ | ------------- | ------------ | ------------ | ------------
+*rsync* | 3.0.6 | `rsync -avv file1 /mnt/foo/file2` | 00:09 min | Verbose
+*rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 /mnt/foo/file2` | 00:21 min | Verbose
+*ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o /mnt/foo/file2` | 00:09 min | Verbose
 
 #### 10 GigaByte
 
-Tool | Version | Command | Elapsed time |
------------- | ------------- | ------------ | ------------
-*rsync* | 3.0.6 | `rsync -avv file1 /mnt/foo/file2` | 01:38 min
-*rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 /mnt/foo/file2` | 04:12 min
-*ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o /mnt/foo/file2` | 01:34 min
+Tool | Version | Command | Elapsed time | Comment |
+------------ | ------------- | ------------ | ------------ | ------------
+*rsync* | 3.0.6 | `rsync -avv file1 /mnt/foo/file2` | 01:38 min | Verbose
+*rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 /mnt/foo/file2` | 04:12 min | Verbose
+*ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o /mnt/foo/file2` | 01:34 min | Verbose

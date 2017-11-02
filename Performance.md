@@ -1,5 +1,3 @@
-## Performance
-
 I have tested the performance of *ByteWeiser* and compared it with the results of *rsync*.
 
 For that, I created a file (`file1`) and duplicated it. Then, I edited the duplicate (`file2`) using *Vim* (yes, seriously) and changed a single byte at the end of the file.

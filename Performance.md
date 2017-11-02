@@ -41,11 +41,11 @@ For this test, the target file is located on a *CIFS* mount in `/mnt/foo`.
 
 ### 1 GigaByte
 
-Tool | Version | Command | Elapsed time | Verbose |
------------- | ------------- | ------------ | ------------ | ------------
-*rsync* | 3.0.6 | `rsync -avv file1 /mnt/foo/file2` | 00:09 min | Yes
-*rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 /mnt/foo/file2` | 00:21 min | Yes
-*ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o /mnt/foo/file2` | 00:09 min | Yes
+Tool | Version | Command | Elapsed time |
+------------ | ------------- | ------------ | ------------ 
+*rsync* | 3.0.6 | `rsync -avv file1 /mnt/foo/file2` | 00:09 min
+*rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 /mnt/foo/file2` | 00:21 min
+*ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o /mnt/foo/file2` | 00:09 min
 
 ### 10 GigaByte
 

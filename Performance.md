@@ -16,6 +16,7 @@ The tests have been performed on my current system at work:
   * **Speed:** SATA 3Gb/s
   * **Sectors:** 4K
   * **File system:** *ext4*
+* **Operating system:** *Linux* (64-Bit)
 
 ### 1 GigaByte
 

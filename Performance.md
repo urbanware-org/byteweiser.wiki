@@ -23,9 +23,9 @@ The tests have been performed on my current system at work:
 
 Tool | Version | Command | Elapsed time | Verbose |
 ------------ | ------------- | ------------ | ------------ | ------------
-*rsync* | 3.0.6 | ```rsync -avv file1 file2``` | 00:11 min | Yes
-*rsync* | 3.0.6 | ```rsync -avv --no-whole-file file1 file2``` | 00:10 min | Yes
-*ByteWeiser* | 1.0.0-rc1 | ```byteweiser.py -i file1 -o file2``` | 00:03 min | Yes
+*rsync* | 3.0.6 | `rsync -avv file1 file2` | 00:11 min | Yes
+*rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 file2` | 00:10 min | Yes
+*ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o file2` | 00:03 min | Yes
 
 
 ### 10 GigaByte

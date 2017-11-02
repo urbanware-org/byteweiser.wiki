@@ -23,7 +23,7 @@ Tool | Version | Command | Elapsed time | Verbose |
 ------------ | ------------- | ------------ | ------------ | ------------
 *rsync* | 3.0.6 | `rsync -avv file1 file2` | 00:11 min | Yes
 *rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 file2` | 00:10 min | Yes
-*ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o file2` | 00:03 min | Yes
+*ByteWeiser* | 1.0.0 | `byteweiser.py -i file1 -o file2` | 00:03 min | Yes
 
 ### 10 GigaByte
 
@@ -31,7 +31,7 @@ Tool | Version | Command | Elapsed time | Verbose |
 ------------ | ------------- | ------------ | ------------ | ------------
 *rsync* | 3.0.6 | `rsync -avv file1 file2` | 03:12 min | Yes
 *rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 file2` | 03:52 min | Yes
-*ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o file2` | 02:42 min | Yes
+*ByteWeiser* | 1.0.0 | `byteweiser.py -i file1 -o file2` | 02:42 min | Yes
 
 ## Remote system
 
@@ -45,7 +45,7 @@ Tool | Version | Command | Elapsed time | Verbose |
 ------------ | ------------- | ------------ | ------------ | ------------
 *rsync* | 3.0.6 | `rsync -avv file1 /mnt/foo/file2` | 00:09 min | Yes
 *rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 /mnt/foo/file2` | 00:21 min | Yes
-*ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o /mnt/foo/file2` | 00:09 min | Yes
+*ByteWeiser* | 1.0.0 | `byteweiser.py -i file1 -o /mnt/foo/file2` | 00:09 min | Yes
 
 ### 10 GigaByte
 
@@ -53,4 +53,4 @@ Tool | Version | Command | Elapsed time | Verbose |
 ------------ | ------------- | ------------ | ------------ | ------------
 *rsync* | 3.0.6 | `rsync -avv file1 /mnt/foo/file2` | 01:38 min | Yes
 *rsync* | 3.0.6 | `rsync -avv --no-whole-file file1 /mnt/foo/file2` | 04:12 min | Yes
-*ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o /mnt/foo/file2` | 01:34 min | Yes
+*ByteWeiser* | 1.0.0 | `byteweiser.py -i file1 -o /mnt/foo/file2` | 01:34 min | Yes

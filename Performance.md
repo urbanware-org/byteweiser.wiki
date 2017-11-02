@@ -35,7 +35,7 @@ Tool | Version | Command | Elapsed time | Verbose |
 *ByteWeiser* | 1.0.0-rc1 | `byteweiser.py -i file1 -o file2` | 02:42 min | Yes
 
 
-### Remote system
+## Remote system
 
 Due to the fact, that *ByteWeiser* only supports local paths for the input and output files, the remote directory must be mounted locally (for example by using *CIFS* or *sshfs*).
 

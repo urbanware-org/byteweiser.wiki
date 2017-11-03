@@ -1,8 +1,8 @@
 **Table of contents** 
 * [First steps](#first-steps)
 * [Testing environment](#testing-environment)
-* [Local system](#local-system)
-* [Remote system](#remote-system)
+* [File synchronization on the local system](#file-synchronization-on-the-local-system)
+* [File synchronization from the local to a remote system](#file-synchronization-from-the-local-to-a-remote-system)
 
 ----
 
@@ -31,11 +31,11 @@ The tests have been performed on my current system at work:
 
 [Top](#)
 
-## Local system
-
-### 1 GigaByte
+## File synchronization on the local system
 
 Notice that the elapsed times are average values, no liability assumed.
+
+### 1 GigaByte
 
 Tool | Command | Elapsed time |
 ------------ | ------------- | ---: |
@@ -46,8 +46,6 @@ Tool | Command | Elapsed time |
 
 ### 10 GigaByte
 
-Notice that the elapsed times are average values, no liability assumed.
-
 Tool | Command | Elapsed time |
 ------------ | ------------- | ---: |
 *rsync* | `rsync -avv file1 file2` | 03:12 min
@@ -57,15 +55,15 @@ Tool | Command | Elapsed time |
 
 [Top](#)
 
-## Remote system
+## File synchronization from the local to a remote system
 
 Due to the fact, that *ByteWeiser* only supports local paths for the input and output files, the remote directory must be mounted locally (for example by using *CIFS* or *sshfs*).
 
 For this test, the target file is located on a *CIFS* mount in `/mnt/foo`.
 
-### 1 GigaByte
-
 Notice that the elapsed times are average values, no liability assumed.
+
+### 1 GigaByte
 
 Tool | Command | Elapsed time |
 ------------ | ------------- | ---: |
@@ -74,8 +72,6 @@ Tool | Command | Elapsed time |
 *ByteWeiser* | `byteweiser.py -i file1 -o /mnt/foo/file2` | 00:09 min
 
 ### 10 GigaByte
-
-Notice that the elapsed times are average values, no liability assumed.
 
 Tool | Command | Elapsed time |
 ------------ | ------------- | ---: |

@@ -10,7 +10,7 @@
 
 I have tested the performance of *ByteWeiser* and compared it with the results of *rsync*.
 
-For that, I created a file (`file1`) consisting of random bytes (via `/dev/urandom`) with the size of 1 GigaByte and duplicated it. Then, I edited the duplicate (`file2`) using *Vim* (yes, seriously) and changed a single byte at the end of the file.
+For that, I created a file (`file1`) consisting of random bytes (using `/dev/urandom`) with the size of 1 GigaByte and duplicated it. Then, I edited the duplicate (`file2`) using *Vim* (yes, seriously) and changed a single byte at the end of the file.
 
 After that, I did the same with a 10 GigaByte file.
 

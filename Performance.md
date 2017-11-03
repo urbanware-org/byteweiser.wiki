@@ -1,12 +1,20 @@
+**Table of contents** 
+* [First steps](#first-steps)
+* [Testing environment](#testing-environment)
+* [Local system](#local-system)
+* [Remote system](#remote-system)
+
+----
+
+## First steps
+
 I have tested the performance of *ByteWeiser* and compared it with the results of *rsync*.
 
 For that, I created a file (`file1`) and duplicated it. Then, I edited the duplicate (`file2`) using *Vim* (yes, seriously) and changed a single byte at the end of the file.
 
-Notice that the elapsed times are average values, no liability assumed.
+[Top](#)
 
-## Local system
-
-### Environment
+## Testing environment
 
 The tests have been performed on my current system at work:
 
@@ -21,10 +29,16 @@ The tests have been performed on my current system at work:
   * *rsync* 3.0.6
   * *ByteWeiser* 1.0.0
 
+[Top](#)
+
+## Local system
+
 ### 1 GigaByte
 
+Notice that the elapsed times are average values, no liability assumed.
+
 Tool | Command | Elapsed time |
------------- | ------------- | ------------
+------------ | ------------- | ---: |
 *rsync* | `rsync -avv file1 file2` | 00:11 min
 *rsync* | `rsync -avv --no-whole-file file1 file2` | 00:10 min
 *ByteWeiser* | `byteweiser.py -i file1 -o file2` | 00:03 min
@@ -32,12 +46,16 @@ Tool | Command | Elapsed time |
 
 ### 10 GigaByte
 
+Notice that the elapsed times are average values, no liability assumed.
+
 Tool | Command | Elapsed time |
------------- | ------------- | ------------
+------------ | ------------- | ---: |
 *rsync* | `rsync -avv file1 file2` | 03:12 min
 *rsync* | `rsync -avv --no-whole-file file1 file2` | 03:52 min
 *ByteWeiser* | `byteweiser.py -i file1 -o file2` | 02:42 min
 *ByteWeiser* | `byteweiser.py -i file1 -o file2 -q` | 02:31 min
+
+[Top](#)
 
 ## Remote system
 
@@ -47,16 +65,22 @@ For this test, the target file is located on a *CIFS* mount in `/mnt/foo`.
 
 ### 1 GigaByte
 
+Notice that the elapsed times are average values, no liability assumed.
+
 Tool | Command | Elapsed time |
------------- | ------------- | ------------
+------------ | ------------- | ---: |
 *rsync* | `rsync -avv file1 /mnt/foo/file2` | 00:09 min
 *rsync* | `rsync -avv --no-whole-file file1 /mnt/foo/file2` | 00:21 min
 *ByteWeiser* | `byteweiser.py -i file1 -o /mnt/foo/file2` | 00:09 min
 
 ### 10 GigaByte
 
+Notice that the elapsed times are average values, no liability assumed.
+
 Tool | Command | Elapsed time |
------------- | ------------- | ------------
+------------ | ------------- | ---: |
 *rsync* | `rsync -avv file1 /mnt/foo/file2` | 01:38 min
 *rsync* | `rsync -avv --no-whole-file file1 /mnt/foo/file2` | 04:12 min
 *ByteWeiser* | `byteweiser.py -i file1 -o /mnt/foo/file2` | 01:34 min
+
+[Top](#)

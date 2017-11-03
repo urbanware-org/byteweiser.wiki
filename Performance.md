@@ -10,7 +10,9 @@
 
 I have tested the performance of *ByteWeiser* and compared it with the results of *rsync*.
 
-For that, I created a file (`file1`) and duplicated it. Then, I edited the duplicate (`file2`) using *Vim* (yes, seriously) and changed a single byte at the end of the file.
+For that, I created a file (`file1`) consisting of random bytes (via `/dev/urandom`) with the size of 1 GigaByte and duplicated it. Then, I edited the duplicate (`file2`) using *Vim* (yes, seriously) and changed a single byte at the end of the file.
+
+After that, I did the same with a 10 GigaByte file.
 
 [Top](#)
 
@@ -59,7 +61,7 @@ Tool | Command | Elapsed time |
 
 Due to the fact, that *ByteWeiser* only supports local paths for the input and output files, the remote directory must be mounted locally (for example by using *CIFS* or *sshfs*).
 
-For this test, the target file is located on a *CIFS* mount in `/mnt/foo`.
+For this test, the target file is located on a network storage system, mounted to `/mnt/foo` using *CIFS*.
 
 Notice that the elapsed times are average values, no liability assumed.
 

@@ -61,7 +61,7 @@ Tool | Command | Elapsed time |
 
 Due to the fact, that *ByteWeiser* only supports local paths for the input and output files, the remote directory must be mounted locally (for example by using *CIFS* or *sshfs*).
 
-For this test, the target file is located on a network storage system, mounted to `/mnt/foo` using *CIFS*.
+For this test, the target file is located on a network-attached storage system, mounted to `/mnt/foo` using *CIFS*.
 
 Notice that the elapsed times are average values, no liability assumed.
 

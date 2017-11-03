@@ -5,7 +5,7 @@
 
 ## Performance
 
-The performance of *ByteWeiser* has been compared with the performance of *rsync*.
+The performance of *ByteWeiser* has been tested and compared it with the results of *rsync*.
 
 Details can be found [here](Performance).
 

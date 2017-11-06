@@ -72,6 +72,7 @@ Tool | Command | Elapsed time |
 *rsync* | `rsync -avv file1 /mnt/foo/file2` | 00:09 min
 *rsync* | `rsync -avv --no-whole-file file1 /mnt/foo/file2` | 00:21 min
 *ByteWeiser* | `byteweiser.py -i file1 -o /mnt/foo/file2` | 00:09 min
+*ByteWeiser* | `byteweiser.py -i file1 -o /mnt/foo/file2 -q` | 00:08 min
 
 ### 10 GigaByte
 
@@ -80,5 +81,6 @@ Tool | Command | Elapsed time |
 *rsync* | `rsync -avv file1 /mnt/foo/file2` | 01:38 min
 *rsync* | `rsync -avv --no-whole-file file1 /mnt/foo/file2` | 04:12 min
 *ByteWeiser* | `byteweiser.py -i file1 -o /mnt/foo/file2` | 01:34 min
+*ByteWeiser* | `byteweiser.py -i file1 -o /mnt/foo/file2 -q` | 01:32 min
 
 [Top](#)

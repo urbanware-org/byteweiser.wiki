@@ -29,7 +29,7 @@ The tests have been performed on my current system at work:
 * **Operating system:** *Linux* (64-Bit)
 * **Tools used:**
   * *rsync* 3.0.6
-  * *ByteWeiser* 1.0.0
+  * *ByteWeiser* 1.0.1
 
 [Top](#)
 

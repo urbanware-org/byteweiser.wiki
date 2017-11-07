@@ -35,7 +35,7 @@ The tests have been performed on my current system at work:
 
 ## File synchronization on the local system
 
-Notice that the elapsed times are average values, no liability assumed.
+Notice that the performance depends on the environment and that the elapsed times are average values, no liability assumed.
 
 ### 1 GigaByte
 
@@ -63,7 +63,7 @@ Due to the fact, that *ByteWeiser* only supports local paths for the input and o
 
 For this test, the target file is located on a network-attached storage system, mounted to `/mnt/foo` using *CIFS*.
 
-Notice that the elapsed times are average values, no liability assumed.
+Notice that the performance depends on the environment and that the elapsed times are average values, no liability assumed.
 
 ### 1 GigaByte
 

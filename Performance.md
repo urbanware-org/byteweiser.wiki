@@ -18,7 +18,9 @@ After that, I did the same with a 10 GigaByte file.
 
 ## Testing environment
 
-The tests shown below have been performed on my current system at work:
+The tests shown below have been performed on my desktop system at work in April 2017.
+
+Hardware:
 
 *   **CPU:** *Intel Core i7-4770* @ 3.40GHz
 *   **RAM:** 32 GigaByte DDR3
@@ -26,6 +28,9 @@ The tests shown below have been performed on my current system at work:
     *   **Speed:** SATA 3Gb/s
     *   **Sectors:** 4K
     *   **File system:** *ext4*
+
+Software:
+
 *   **Operating system:** *Linux* (64-Bit)
 *   **Tools used:**
     *   *rsync* 3.0.6
